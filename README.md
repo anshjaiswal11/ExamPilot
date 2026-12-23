@@ -1,5 +1,14 @@
-# ExamPilot - Your Comprehensive Study & Career Assistant
+# ExamPilot — AI Study & Career Assistant
 
+> **For recruiters:** A React web app combining AI study tools (PDF summarizer, lecture summaries, test generator) with career tools (résumé/ATS feedback, interview prep).
+
+**Problem:** Students juggle separate tools for studying, test practice, and placement preparation.
+**What I built:** AI PDF summarizer with Q&A, theory/research assistants, YouTube lecture summaries, smart test generator, and a career platform with résumé analysis and interview preparation.
+**Stack:** React 18 · Tailwind CSS · Framer Motion · OpenRouter AI APIs
+**Run it:** `npm install` then `npm run dev` (Node 16+, OpenRouter API key) — see *Getting Started* below.
+**Author:** Ansh Jaiswal — Software Developer Intern @ AetherNova, B.Tech CSE 2027, LPU · [LinkedIn](https://www.linkedin.com/in/anshjais)
+
+---
 A cutting-edge, AI-powered platform built with React and modern technologies to revolutionize learning, research, and career development.
 
 ## 🚀 Key Features
@@ -103,10 +112,10 @@ src/
 ### Installation
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/citewise-ai.git
+git clone https://github.com/anshjaiswal11/ExamPilot.git
 
 # Install dependencies
-cd citewise-ai
+cd ExamPilot
 npm install
 
 # Set up environment
@@ -197,8 +206,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 - **Email**: support@rmslpu.xyz
-- **GitHub Issues**: [Report a bug](https://github.com/yourusername/rms-react/issues)
-- **Documentation**: [Wiki](https://github.com/yourusername/rms-react/wiki)
+- **GitHub Issues**: [Report a bug](https://github.com/anshjaiswal11/ExamPilot/issues)
+- **Documentation**: [Wiki](https://github.com/anshjaiswal11/ExamPilot)
 
 ## 🔮 Roadmap
 
